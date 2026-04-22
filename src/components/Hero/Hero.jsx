@@ -6,7 +6,7 @@ function Hero() {
     <section className={styles.container}>
       <div className={styles.text}>
         <h1>
-          Frontend Developer in Progress 🚀
+          Software Developer in Progress 🚀
         </h1>
 
         <p>
