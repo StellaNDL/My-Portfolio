@@ -1,0 +1,21 @@
+.button {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+
+  padding: 10px 14px;
+  border-radius: 50px;
+  border: none;
+
+  background: var(--accent);
+  color: white;
+  font-weight: bold;
+
+  cursor: pointer;
+  box-shadow: var(--shadow);
+  transition: transform 0.2s ease;
+}
+
+.button:hover {
+  transform: translateY(-3px);
+}
